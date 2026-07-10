@@ -1,0 +1,28 @@
+{
+  "pensamentos": [
+    {
+      "id": 1,
+      "conteudo": "Simbora!",
+      "autoria": "Dev 1",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 2,
+      "conteudo": "Vou ser o rei dos Devs",
+      "autoria": "Dev D.",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 3,
+      "conteudo": "COMO TIRA O CAPSLOCK??",
+      "autoria": "Dev novo",
+      "modelo": "modelo2"
+    },
+    {
+      "conteudo": "Ficou bom? acho que sim",
+      "autoria": "Dev 99",
+      "modelo": "modelo3",
+      "id": 4
+    }
+  ]
+}
