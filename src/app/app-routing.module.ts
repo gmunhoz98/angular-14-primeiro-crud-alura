@@ -7,30 +7,30 @@ import { EditarPensamentoComponent } from './componentes/pensamentos/editar-pens
 
 const routes: Routes = [
   {
-    path: "",
+    path: '',
     redirectTo: 'listarPensamento',
-    pathMatch: 'full'
+    pathMatch: 'full',
   },
   {
-    path: "criarPensamento",
-    component: CriarPensamentoComponent
+    path: 'criarPensamento',
+    component: CriarPensamentoComponent,
   },
   {
-    path: "listarPensamento",
-    component: ListarPensamentoComponent
+    path: 'listarPensamento',
+    component: ListarPensamentoComponent,
   },
   {
-    path: "pensamentos/excluirPensamento/:id",
-    component: ExcluirPensamentoComponent
+    path: 'pensamentos/excluirPensamento/:id',
+    component: ExcluirPensamentoComponent,
   },
   {
-    path: "pensamentos/editarPensamento/:id",
-    component: EditarPensamentoComponent
+    path: 'pensamentos/editarPensamento/:id',
+    component: EditarPensamentoComponent,
   },
 ];
 
 @NgModule({
   imports: [RouterModule.forRoot(routes)],
-  exports: [RouterModule]
+  exports: [RouterModule],
 })
-export class AppRoutingModule { }
+export class AppRoutingModule {}

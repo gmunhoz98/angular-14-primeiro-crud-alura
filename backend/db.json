@@ -19,16 +19,256 @@
       "modelo": "modelo2"
     },
     {
-      "conteudo": "Ficou bom? acho que sim",
-      "autoria": "Dev 99",
-      "modelo": "modelo3",
-      "id": 4
+      "id": 4,
+      "conteudo": "Nada no mundo pode substituir a persistência. O talento não pode; nada é mais comum do que homens fracassados com talento. A genialidade não pode; a genialidade não recompensada é quase um provérbio. A educação não pode; o mundo está cheio de instruídos negligenciados. Apenas a persistência e a determinação são onipotentes. O slogan 'siga em frente' resolveu e sempre resolverá os problemas da raça humana.",
+      "autoria": "O Chorão",
+      "modelo": "modelo1"
     },
     {
       "conteudo": "Que a força esteja com você",
       "autoria": "Yoda",
       "modelo": "modelo1",
       "id": 5
+    },
+    {
+      "id": 6,
+      "conteudo": "Na minha máquina funciona perfeitamente.",
+      "autoria": "Dev Clássico",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 7,
+      "conteudo": "git push origin master --force",
+      "autoria": "Agente do Caos",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 8,
+      "conteudo": "Só mais um commit antes de dormir...",
+      "autoria": "A Coruja",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 9,
+      "conteudo": "Em caso de incêndio: git commit, git push, saia do prédio.",
+      "autoria": "Bombeiro Dev",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 10,
+      "conteudo": "O código não é ruim, é legado.",
+      "autoria": "Filósofo",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 11,
+      "conteudo": "Programador: Um organismo que converte café em código.",
+      "autoria": "Biólogo",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 12,
+      "conteudo": "A culpa é do cache.",
+      "autoria": "Dev Frontend",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 13,
+      "conteudo": "Encontrei a solução no StackOverflow, mas o link estava quebrado.",
+      "autoria": "O Azarado",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 14,
+      "conteudo": "Comitei na branch errada. De novo.",
+      "autoria": "Estagiário",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 15,
+      "conteudo": "Sexta-feira 17h não é hora de deploy.",
+      "autoria": "O Sábio",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 16,
+      "conteudo": "CTRL+C, CTRL+V, rezar.",
+      "autoria": "Dev Religioso",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 17,
+      "conteudo": "Ponto e vírgula é vida.",
+      "autoria": "Nostálgico do C",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 18,
+      "conteudo": "Quem documenta código é quem não sabe ler.",
+      "autoria": "Dev Arrogante",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 19,
+      "conteudo": "Eu sei que não devia, mas usei !important.",
+      "autoria": "Designer Desesperado",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 20,
+      "conteudo": "Cadê o log do erro?",
+      "autoria": "Suporte",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 21,
+      "conteudo": "Testes em produção são mais emocionantes.",
+      "autoria": "Kamikaze",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 22,
+      "conteudo": "O servidor caiu, mas o sorriso continua.",
+      "autoria": "Resiliente",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 23,
+      "conteudo": "Amanhã eu refatoro (Mentira).",
+      "autoria": "Procrastinador",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 24,
+      "conteudo": "Sinto muito, Dave. Não posso fazer isso.",
+      "autoria": "HAL 9000",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 25,
+      "conteudo": "Qual a diferença entre Java e JavaScript?",
+      "autoria": "Recrutador",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 26,
+      "conteudo": "Preciso de mais café.",
+      "autoria": "Dev Zumbi",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 27,
+      "conteudo": "Vida longa e próspera.",
+      "autoria": "Spock",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 28,
+      "conteudo": "Erro 404 - Motivação não encontrada.",
+      "autoria": "Dev Cansado",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 29,
+      "conteudo": "Deixa eu só colocar um console.log() aqui rapidinho...",
+      "autoria": "Detetive",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 30,
+      "conteudo": "Onde está o erro de sintaxe na linha 42?",
+      "autoria": "Mochileiro",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 31,
+      "conteudo": "O problema está entre o teclado e a cadeira.",
+      "autoria": "Suporte Nível 3",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 32,
+      "conteudo": "Centrar uma div é minha maior habilidade.",
+      "autoria": "O Mentiroso",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 33,
+      "conteudo": "Hello, Friend.",
+      "autoria": "Elliot",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 34,
+      "conteudo": "while (alive) { code(); }",
+      "autoria": "Programador Raiz",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 35,
+      "conteudo": "Apaguei o banco de dados sem querer.",
+      "autoria": "Ops",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 36,
+      "conteudo": "Docker vai resolver tudo, confia.",
+      "autoria": "DevOps Esperançoso",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 37,
+      "conteudo": "Meu código, minhas regras.",
+      "autoria": "O Rebelde",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 38,
+      "conteudo": "A nuvem é apenas o computador de outra pessoa.",
+      "autoria": "O Paranoico",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 39,
+      "conteudo": "Uma API para governar a todos.",
+      "autoria": "Sauron Dev",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 40,
+      "conteudo": "Isso não é um bug, é uma feature não documentada.",
+      "autoria": "Gerente de Produto",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 41,
+      "conteudo": "Você não passará (no code review)!",
+      "autoria": "Gandalf Senior",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 42,
+      "conteudo": "Não entendi nada do que eu mesmo escrevi ontem.",
+      "autoria": "O Amnésico",
+      "modelo": "modelo1"
+    },
+    {
+      "id": 43,
+      "conteudo": "Mudar de framework ou não mudar? Eis a questão.",
+      "autoria": "Hamlet Web",
+      "modelo": "modelo2"
+    },
+    {
+      "id": 44,
+      "conteudo": "Pular testes economiza tempo de build.",
+      "autoria": "Speedrunner",
+      "modelo": "modelo3"
+    },
+    {
+      "id": 45,
+      "conteudo": "Acabou a energia, e eu não salvei.",
+      "autoria": "O Chorão",
+      "modelo": "modelo1"
     }
   ]
 }
