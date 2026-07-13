@@ -11,6 +11,7 @@ export class ListarPensamentoComponent implements OnInit {
   listaPensamentos: Pensamento[] = [];
 
   constructor(private service: PensamentoService) {}
+  
   paginaAtual: number = 1;
   haMaisPensamentos: boolean = true;
   filtro: string = '';

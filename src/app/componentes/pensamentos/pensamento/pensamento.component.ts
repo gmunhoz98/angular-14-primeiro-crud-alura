@@ -1,5 +1,6 @@
 import { Component, Input, OnInit } from '@angular/core';
 import { Pensamento } from '../pensamentos';
+import { PensamentoService } from '../pensamento.service';
 
 @Component({
   selector: 'app-pensamento',
@@ -9,12 +10,13 @@ import { Pensamento } from '../pensamentos';
 export class PensamentoComponent implements OnInit {
   @Input() pensamento: Pensamento = {
     id: 0,
-    conteudo: 'To cansado',
-    autoria: 'Gabriel',
-    modelo: 'modelo3',
+    conteudo: '',
+    autoria: '',
+    modelo: '',
+    favorito: false,
   };
 
-  constructor() {}
+  constructor(private service: PensamentoService) {}
 
   ngOnInit(): void {}
 
@@ -23,5 +25,17 @@ export class PensamentoComponent implements OnInit {
       return 'pensamento-g';
     }
     return 'pensamento-p';
+  }
+
+  mudarIconeFavorito(): string {
+    if (!this.pensamento.favorito) {
+      return 'inativo';
+    } else {
+      return 'ativo';
+    }
+  }
+
+  atualizarFavoritos() {
+    this.service.mudarFavorito(this.pensamento).subscribe();
   }
 }

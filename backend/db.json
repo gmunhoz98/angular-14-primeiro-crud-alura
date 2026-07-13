@@ -4,271 +4,526 @@
       "id": 1,
       "conteudo": "Simbora!",
       "autoria": "Dev 1",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 2,
       "conteudo": "Vou ser o rei dos Devs",
       "autoria": "Dev D.",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": true
     },
     {
       "id": 3,
       "conteudo": "COMO TIRA O CAPSLOCK??",
       "autoria": "Dev novo",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": true
     },
     {
       "id": 4,
       "conteudo": "Nada no mundo pode substituir a persistência. O talento não pode; nada é mais comum do que homens fracassados com talento. A genialidade não pode; a genialidade não recompensada é quase um provérbio. A educação não pode; o mundo está cheio de instruídos negligenciados. Apenas a persistência e a determinação são onipotentes. O slogan 'siga em frente' resolveu e sempre resolverá os problemas da raça humana.",
-      "autoria": "O Chorão",
-      "modelo": "modelo1"
+      "autoria": "Dev persistente",
+      "modelo": "modelo1",
+      "favorito": true
     },
     {
       "conteudo": "Que a força esteja com você",
       "autoria": "Yoda",
       "modelo": "modelo1",
+      "favorito": false,
       "id": 5
     },
     {
       "id": 6,
       "conteudo": "Na minha máquina funciona perfeitamente.",
       "autoria": "Dev Clássico",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
     },
     {
       "id": 7,
       "conteudo": "git push origin master --force",
       "autoria": "Agente do Caos",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 8,
       "conteudo": "Só mais um commit antes de dormir...",
       "autoria": "A Coruja",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": false
     },
     {
       "id": 9,
       "conteudo": "Em caso de incêndio: git commit, git push, saia do prédio.",
       "autoria": "Bombeiro Dev",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
     },
     {
       "id": 10,
       "conteudo": "O código não é ruim, é legado.",
       "autoria": "Filósofo",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": false
     },
     {
       "id": 11,
       "conteudo": "Programador: Um organismo que converte café em código.",
       "autoria": "Biólogo",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 12,
       "conteudo": "A culpa é do cache.",
       "autoria": "Dev Frontend",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
     },
     {
       "id": 13,
       "conteudo": "Encontrei a solução no StackOverflow, mas o link estava quebrado.",
       "autoria": "O Azarado",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": false
     },
     {
       "id": 14,
       "conteudo": "Comitei na branch errada. De novo.",
       "autoria": "Estagiário",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 15,
       "conteudo": "Sexta-feira 17h não é hora de deploy.",
       "autoria": "O Sábio",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
     },
     {
       "id": 16,
       "conteudo": "CTRL+C, CTRL+V, rezar.",
       "autoria": "Dev Religioso",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": true
     },
     {
       "id": 17,
       "conteudo": "Ponto e vírgula é vida.",
       "autoria": "Nostálgico do C",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 18,
       "conteudo": "Quem documenta código é quem não sabe ler.",
       "autoria": "Dev Arrogante",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
     },
     {
       "id": 19,
       "conteudo": "Eu sei que não devia, mas usei !important.",
       "autoria": "Designer Desesperado",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": false
     },
     {
       "id": 20,
       "conteudo": "Cadê o log do erro?",
       "autoria": "Suporte",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 21,
       "conteudo": "Testes em produção são mais emocionantes.",
       "autoria": "Kamikaze",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
     },
     {
       "id": 22,
       "conteudo": "O servidor caiu, mas o sorriso continua.",
       "autoria": "Resiliente",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": false
     },
     {
       "id": 23,
       "conteudo": "Amanhã eu refatoro (Mentira).",
       "autoria": "Procrastinador",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 24,
       "conteudo": "Sinto muito, Dave. Não posso fazer isso.",
       "autoria": "HAL 9000",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
     },
     {
       "id": 25,
       "conteudo": "Qual a diferença entre Java e JavaScript?",
       "autoria": "Recrutador",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": false
     },
     {
       "id": 26,
       "conteudo": "Preciso de mais café.",
       "autoria": "Dev Zumbi",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 27,
       "conteudo": "Vida longa e próspera.",
       "autoria": "Spock",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
     },
     {
       "id": 28,
       "conteudo": "Erro 404 - Motivação não encontrada.",
       "autoria": "Dev Cansado",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": false
     },
     {
       "id": 29,
       "conteudo": "Deixa eu só colocar um console.log() aqui rapidinho...",
       "autoria": "Detetive",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 30,
       "conteudo": "Onde está o erro de sintaxe na linha 42?",
       "autoria": "Mochileiro",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
     },
     {
       "id": 31,
       "conteudo": "O problema está entre o teclado e a cadeira.",
       "autoria": "Suporte Nível 3",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": true
     },
     {
       "id": 32,
       "conteudo": "Centrar uma div é minha maior habilidade.",
       "autoria": "O Mentiroso",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 33,
       "conteudo": "Hello, Friend.",
       "autoria": "Elliot",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
     },
     {
       "id": 34,
       "conteudo": "while (alive) { code(); }",
       "autoria": "Programador Raiz",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": false
     },
     {
       "id": 35,
       "conteudo": "Apaguei o banco de dados sem querer.",
       "autoria": "Ops",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 36,
       "conteudo": "Docker vai resolver tudo, confia.",
       "autoria": "DevOps Esperançoso",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
     },
     {
       "id": 37,
       "conteudo": "Meu código, minhas regras.",
       "autoria": "O Rebelde",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": false
     },
     {
       "id": 38,
       "conteudo": "A nuvem é apenas o computador de outra pessoa.",
       "autoria": "O Paranoico",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 39,
       "conteudo": "Uma API para governar a todos.",
       "autoria": "Sauron Dev",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
     },
     {
       "id": 40,
       "conteudo": "Isso não é um bug, é uma feature não documentada.",
       "autoria": "Gerente de Produto",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": false
     },
     {
       "id": 41,
       "conteudo": "Você não passará (no code review)!",
       "autoria": "Gandalf Senior",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 42,
       "conteudo": "Não entendi nada do que eu mesmo escrevi ontem.",
       "autoria": "O Amnésico",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
     },
     {
       "id": 43,
       "conteudo": "Mudar de framework ou não mudar? Eis a questão.",
       "autoria": "Hamlet Web",
-      "modelo": "modelo2"
+      "modelo": "modelo2",
+      "favorito": false
     },
     {
       "id": 44,
       "conteudo": "Pular testes economiza tempo de build.",
       "autoria": "Speedrunner",
-      "modelo": "modelo3"
+      "modelo": "modelo3",
+      "favorito": false
     },
     {
       "id": 45,
       "conteudo": "Acabou a energia, e eu não salvei.",
       "autoria": "O Chorão",
-      "modelo": "modelo1"
+      "modelo": "modelo1",
+      "favorito": false
+    },
+    {
+      "id": 46,
+      "conteudo": "A verdadeira arte da programação não está em escrever a primeira linha de código, mas sim na paciência incansável de depurar um sistema inteiro, batendo a picareta na rocha repetidas vezes, enfrentando a escuridão do terminal até finalmente encontrar aquele pequeno erro de sintaxe que estava escondido como uma pepita de ouro no fundo da mina.",
+      "autoria": "O Anão Desenvolvedor",
+      "modelo": "modelo1",
+      "favorito": false
+    },
+    {
+      "id": 47,
+      "conteudo": "Angular, React ou Vue? No fim do dia, o cliente só quer que o botão de 'Comprar' funcione rápido.",
+      "autoria": "O Pragmático",
+      "modelo": "modelo2",
+      "favorito": false
+    },
+    {
+      "id": 48,
+      "conteudo": "Quando você programa em Java Enterprise Edition usando Spring Boot, às vezes parece que para simplesmente imprimir um 'Olá Mundo' na tela você precisa primeiro criar uma AbstractHelloFactory que implementa uma IHelloService, injetar suas dependências via construtor, configurar um bean no contexto e só então rezar para o Garbage Collector não levar sua motivação embora antes da compilação terminar.",
+      "autoria": "Arquiteto Java Sênior",
+      "modelo": "modelo3",
+      "favorito": false
+    },
+    {
+      "id": 49,
+      "conteudo": "Nunca confie em um código que compila de primeira. Tem sempre algo errado que você ainda não viu.",
+      "autoria": "Dev Desconfiado",
+      "modelo": "modelo1",
+      "favorito": false
+    },
+    {
+      "id": 50,
+      "conteudo": "Tentar centralizar uma div me ensinou mais sobre humildade do que qualquer livro de autoajuda.",
+      "autoria": "Front-end Sofredor",
+      "modelo": "modelo2",
+      "favorito": false
+    },
+    {
+      "id": 51,
+      "conteudo": "A promessa do Python era ser uma linguagem limpa, legível e rápida para escrever. Aí você decide usar o Django e de repente se vê perdido no meio de dezenas de migrações corrompidas no banco de dados, tentando entender por que o ORM gerou uma query SQL com oitocentas linhas de JOINs apenas para buscar o nome do usuário logado na sessão.",
+      "autoria": "Entusiasta Python",
+      "modelo": "modelo3",
+      "favorito": false
+    },
+    {
+      "id": 52,
+      "conteudo": "O melhor amigo do programador não é o cachorro, é o Ctrl+Z.",
+      "autoria": "Desenvolvedor Arrependido",
+      "modelo": "modelo1",
+      "favorito": false
+    },
+    {
+      "id": 53,
+      "conteudo": "Se o código funciona, não toque. Se não funciona, chame de 'feature em desenvolvimento' e vá tomar café.",
+      "autoria": "O Sobrevivente",
+      "modelo": "modelo2",
+      "favorito": false
+    },
+    {
+      "id": 54,
+      "conteudo": "Trabalhar como Fullstack é ter a oportunidade incrível de quebrar o frontend e o backend no mesmo dia.",
+      "autoria": "Fullstack Sincero",
+      "modelo": "modelo3",
+      "favorito": false
+    },
+    {
+      "id": 55,
+      "conteudo": "Os formulários reativos no Angular são uma maravilha da engenharia de software moderna, permitindo um controle absurdamente detalhado sobre cada campo inserido, validações assíncronas cruzadas e subscrições em tempo real via RxJS. O único problema é que você passa três dias escrevendo código TypeScript só para fazer um campo de 'Nome' aceitar apenas letras e não deixar o botão piscar na tela.",
+      "autoria": "Dev Angular",
+      "modelo": "modelo1",
+      "favorito": false
+    },
+    {
+      "id": 56,
+      "conteudo": "A documentação é como o manual do micro-ondas: ninguém lê até que algo comece a pegar fogo.",
+      "autoria": "Engenheiro de Software",
+      "modelo": "modelo2",
+      "favorito": false
+    },
+    {
+      "id": 57,
+      "conteudo": "Meu código está tão limpo que eu mesmo não sei o que ele faz.",
+      "autoria": "O Minimalista",
+      "modelo": "modelo3",
+      "favorito": false
+    },
+    {
+      "id": 58,
+      "conteudo": "Lógica de programação: Se chover, leve guarda-chuva. Senão, se não chover, leve assim mesmo para evitar NullPointerException.",
+      "autoria": "Analista Cauteloso",
+      "modelo": "modelo1",
+      "favorito": false
+    },
+    {
+      "id": 59,
+      "conteudo": "Passar oito horas seguidas encarando a tela do computador, tentando descobrir por que a variável retorna 'undefined', é um teste de resistência mental comparável a escalar uma montanha. Você duvida da sua capacidade, questiona suas escolhas de vida, cogita abrir uma padaria, mas quando finalmente resolve o problema, a sensação de ser o mestre do universo é inigualável.",
+      "autoria": "O Determinado",
+      "modelo": "modelo2",
+      "favorito": false
+    },
+    {
+      "id": 60,
+      "conteudo": "Não sou antissocial, apenas prefiro a previsibilidade das máquinas à complexidade dos humanos.",
+      "autoria": "Dev Introvertido",
+      "modelo": "modelo3",
+      "favorito": false
+    },
+    {
+      "id": 61,
+      "conteudo": "Sexta-feira 18h: 'Vou fazer só um pequeno ajuste na base de dados, é rapidinho'.",
+      "autoria": "Famosas Últimas Palavras",
+      "modelo": "modelo1",
+      "favorito": false
+    },
+    {
+      "id": 62,
+      "conteudo": "Você sabe que está na profissão certa quando resolver um bug te dá mais alegria do que um aumento de salário.",
+      "autoria": "O Apaixonado",
+      "modelo": "modelo2",
+      "favorito": false
+    },
+    {
+      "id": 63,
+      "conteudo": "Tudo é um objeto, até você provar o contrário.",
+      "autoria": "Programador Orientado",
+      "modelo": "modelo3",
+      "favorito": false
+    },
+    {
+      "id": 64,
+      "conteudo": "É fácil se deixar seduzir pelas novas bibliotecas e frameworks da moda que prometem fazer tudo com duas linhas de comando, mas quando o sistema escala e a memória do servidor começa a estourar, a única coisa que salva a sua pele é ter uma base sólida em estruturas de dados, entender como filas, pilhas e heaps funcionam por debaixo dos panos, e não apenas ser um copiador de código.",
+      "autoria": "Arquiteto Raiz",
+      "modelo": "modelo1",
+      "favorito": false
+    },
+    {
+      "id": 65,
+      "conteudo": "Minha senha do banco de dados de produção é mais fraca que a minha senha do Netflix.",
+      "autoria": "Dev Clandestino",
+      "modelo": "modelo2",
+      "favorito": false
+    },
+    {
+      "id": 66,
+      "conteudo": "Comentar o código é igual a limpar a casa: todo mundo sabe que precisa fazer, mas ninguém gosta.",
+      "autoria": "Dev Preguiçoso",
+      "modelo": "modelo3",
+      "favorito": false
+    },
+    {
+      "id": 67,
+      "conteudo": "Tem coisas que só o StackOverflow entende por mim.",
+      "autoria": "Desenvolvedor Moderno",
+      "modelo": "modelo1",
+      "favorito": false
+    },
+    {
+      "id": 68,
+      "conteudo": "Fui atualizar um pacote no NPM e agora meu projeto tem mais vulnerabilidades que o Titanic.",
+      "autoria": "Administrador de Sistemas",
+      "modelo": "modelo2",
+      "favorito": false
+    },
+    {
+      "id": 69,
+      "conteudo": "Não existe sistema sem bugs, existe sistema que ainda não foi testado pelo usuário final.",
+      "autoria": "QA Pessimista",
+      "modelo": "modelo3",
+      "favorito": false
+    },
+    {
+      "id": 70,
+      "conteudo": "Construir um produto tecnológico do zero é uma jornada implacável. Você precisa ter a casca grossa para ouvir críticas, a resiliência para reescrever o código dezenas de vezes e a disciplina inabalável de acordar todos os dias sabendo que o caminho para a lucratividade é longo. Muitas mentes brilhantes desistem no meio do caminho, mas aqueles que se mantêm cavando, eventualmente chegam ao ouro.",
+      "autoria": "Fundador de Startup",
+      "modelo": "modelo1",
+      "favorito": false
+    },
+    {
+      "id": 71,
+      "conteudo": "Aquele momento de pânico quando o código não compila mais e você não faz ideia do que alterou nos últimos 5 minutos.",
+      "autoria": "Dev em Desespero",
+      "modelo": "modelo2",
+      "favorito": false
+    },
+    {
+      "id": 72,
+      "conteudo": "Minha rotina: 10% escrevendo código, 90% descobrindo onde esqueci uma vírgula.",
+      "autoria": "Dev Cansado",
+      "modelo": "modelo3",
+      "favorito": false
+    },
+    {
+      "id": 73,
+      "conteudo": "O servidor não caiu, ele apenas decidiu tirar um momento de reflexão.",
+      "autoria": "SysAdmin Filósofo",
+      "modelo": "modelo1",
+      "favorito": false
+    },
+    {
+      "id": 74,
+      "conteudo": "Se você não tem vergonha do código que escreveu há seis meses, você não evoluiu o suficiente.",
+      "autoria": "Dev Maduro",
+      "modelo": "modelo2",
+      "favorito": false
+    },
+    {
+      "id": 75,
+      "conteudo": "Para entender o que é recursão, você precisa primeiro entender o que é recursão.",
+      "autoria": "Professor de Lógica",
+      "modelo": "modelo3",
+      "favorito": false
     }
   ]
 }
